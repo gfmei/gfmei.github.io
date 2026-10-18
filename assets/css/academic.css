@@ -60,6 +60,8 @@
 .review-conferences { display: flex; flex-wrap: wrap; gap: .15rem .65rem; font-size: .92rem; line-height: 1.8; }
 .review-conferences li { display: inline-flex; align-items: baseline; gap: .65rem; }
 .review-conferences li:not(:last-child)::after { content: '·'; color: var(--global-text-color-light); }
+.review-recognitions { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; list-style: none; padding: 0; margin: .4rem 0 0; font-size: .8rem; line-height: 1.7; }
+.review-recognitions strong { color: var(--global-theme-color); font-weight: 500; }
 .review-journals { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .35rem 1.5rem; font-size: .85rem; line-height: 1.65; color: var(--global-text-color-light); }
 .services-page a:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 4px; }
 @media (max-width: 767px) { .academic-hero { padding: 1.5rem; grid-template-columns: 1fr; } .academic-art { position: absolute; width: 210px; right: -30px; top: 35px; opacity: .17; z-index: 0; pointer-events: none; } .academic-art p { display: none; } .service-review-section { grid-template-columns: 1fr; gap: .6rem; } .cv-experience-entry { padding: 1.1rem; } }
